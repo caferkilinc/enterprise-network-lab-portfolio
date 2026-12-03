@@ -1,0 +1,74 @@
+Packet Tracer 9.0.1 readback — 3 December 2026
+Source: newest Desktop labs/01b-dhcp-dns.pkt
+Observed through the native IOS CLI; transcribed from accessibility text.
+Read-only commands; no configuration changes. Display label R-HQ, IOS hostname Router.
+
+Router#show ip interface brief
+Interface              IP-Address      OK? Method Status                Protocol
+GigabitEthernet0/0     10.10.10.1      YES manual up                    up
+GigabitEthernet0/1     10.10.20.1      YES manual up                    up
+GigabitEthernet0/2     unassigned      YES unset  administratively down down
+Vlan1                  unassigned      YES unset  administratively down down
+Router#show ip route
+Codes: L - local, C - connected, S - static, R - RIP, M - mobile, B - BGP
+       D - EIGRP, EX - EIGRP external, O - OSPF, IA - OSPF inter area
+       N1 - OSPF NSSA external type 1, N2 - OSPF NSSA external type 2
+       E1 - OSPF external type 1, E2 - OSPF external type 2, E - EGP
+       i - IS-IS, L1 - IS-IS level-1, L2 - IS-IS level-2, ia - IS-IS inter area
+       * - candidate default, U - per-user static route, o - ODR
+       P - periodic downloaded static route
+
+Gateway of last resort is not set
+
+     10.0.0.0/8 is variably subnetted, 4 subnets, 2 masks
+C       10.10.10.0/24 is directly connected, GigabitEthernet0/0
+L       10.10.10.1/32 is directly connected, GigabitEthernet0/0
+C       10.10.20.0/24 is directly connected, GigabitEthernet0/1
+L       10.10.20.1/32 is directly connected, GigabitEthernet0/1
+
+Router#show ip dhcp pool
+
+Pool HQ-PERSONEL :
+ Utilization mark (high/low)    : 100 / 0
+ Subnet size (first/next)       : 0 / 0
+ Total addresses                : 511
+ Leased addresses               : 0
+ Excluded addresses             : 2
+ Pending event                  : none
+
+ 0 subnet is currently in the pool
+Router#show ip dhcp binding
+IP address       Client-ID/              Lease expiration        Type
+                 Hardware address
+Router#
+
+Selected excerpt from show running-config (other lines omitted):
+
+ip dhcp excluded-address 10.10.10.1 10.10.10.99
+ip dhcp excluded-address 10.10.10.200 10.10.10.254
+!
+ip dhcp pool HQ-PERSONEL
+!
+!
+!
+ip cef
+
+End of selected excerpt.
+The full running configuration was read. The pool has no network,
+default-router or dns-server directive. No successful lease test is claimed.
+
+Router#show startup-config
+startup-config is not present
+Router#
+
+Server UI observation (not CLI output):
+SRV-01 > Desktop > IP Configuration:
+  IPv4 address: empty
+  Subnet mask: empty
+  Default gateway: 0.0.0.0
+  DNS server: 0.0.0.0
+  IPv4 Static selected
+
+Profile UI observation:
+  Name: default Guest
+  Email and Additional Info: empty

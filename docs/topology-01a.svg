@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 390" role="img" aria-labelledby="title desc">
+<title id="title">Validated 1A topology</title><desc id="desc">PC-A 10.10.10.11/24 and PC-B 10.10.10.12/24 connect to FastEthernet0/1 and 0/2 of SW-HQ, a Cisco 2960 switch.</desc>
+<rect width="880" height="390" rx="16" fill="#f5f8fc"/>
+<g font-family="Arial, sans-serif" text-anchor="middle" fill="#17324d">
+<text x="440" y="36" font-size="22" font-weight="bold">Validated 1A topology</text>
+<path d="M385 159 L220 258 M495 159 L660 258" stroke="#24805b" stroke-width="4" fill="none"/>
+<rect x="320" y="74" width="240" height="92" rx="12" fill="#17324d"/>
+<text x="440" y="109" font-size="21" font-weight="bold" fill="white">SW-HQ</text><text x="440" y="139" font-size="17" fill="white">Cisco 2960-24TT</text>
+<rect x="80" y="253" width="280" height="94" rx="12" fill="white" stroke="#6d879f"/>
+<text x="220" y="284" font-size="20" font-weight="bold">PC-A</text><text x="220" y="313" font-size="19">10.10.10.11/24</text><text x="220" y="334" font-size="14">FastEthernet0</text>
+<rect x="520" y="253" width="280" height="94" rx="12" fill="white" stroke="#6d879f"/>
+<text x="660" y="284" font-size="20" font-weight="bold">PC-B</text><text x="660" y="313" font-size="19">10.10.10.12/24</text><text x="660" y="334" font-size="14">FastEthernet0</text>
+<text x="260" y="197" font-size="16">SW-HQ Fa0/1</text><text x="620" y="197" font-size="16">SW-HQ Fa0/2</text>
+<text x="440" y="378" font-size="14">Copper straight-through · Same subnet · No gateway required</text>
+</g></svg>
