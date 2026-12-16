@@ -1,0 +1,1 @@
+ÖRNEK • Kurgu. PC-A tarayıcısında http://10.10.20.53 isteği zaman aşımına uğradı.

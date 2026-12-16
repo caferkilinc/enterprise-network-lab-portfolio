@@ -1,0 +1,9 @@
+{
+  "example": false,
+  "client": "PC-A",
+  "tests": {
+    "T03": {"status":"PASS","observed":"10.10.10.100/24, geçit 10.10.10.1 ve DNS 10.10.20.53. R-HQ kirası PC-A ile eşleşti.","evidence":"kanit/once/T03.txt"},
+    "T04": {"status":"PASS","observed":"IP ile Cisco Packet Tracer karşılama sayfası ve dört bağlantı açıldı.","evidence":"kanit/once/T04.txt"},
+    "T05": {"status":"PASS","observed":"İlk sorguda zaman aşımı görüldü. DNS hizmeti açılınca ad 10.10.20.53 adresine çözüldü ve aynı sayfa açıldı.","evidence":"kanit/once/T05.txt"}
+  }
+}

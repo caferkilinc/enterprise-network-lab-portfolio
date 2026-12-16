@@ -1,0 +1,17 @@
+16 Aralık 2026 · 01b-dns-deneyi.pkt · PC-A
+SRV-01 > Services > DNS > DNS Service On
+portal.lab.test    A Record    10.10.20.53
+
+C:\>nslookup portal.lab.test
+
+Server: [10.10.20.53]
+Address:  10.10.20.53
+
+Non-authoritative answer:
+Name:   portal.lab.test
+Address:   10.10.20.53
+
+PC-A > Desktop > Web Browser
+1. http://10.10.20.53 açıldı. Cisco Packet Tracer başlığı ve dört bağlantı göründü.
+2. Tarayıcı yeniden açıldı. http://portal.lab.test aynı sayfayı yükledi.
+İki ekrandaki Quick Links bağlantıları sırasıyla A small page, Copyrights, Image page ve Image idi.

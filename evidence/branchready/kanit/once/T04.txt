@@ -1,0 +1,7 @@
+16 Aralık 2026 · 01b-branchready.pkt · PC-A > Desktop > Web Browser
+Ekran gözlemi
+URL http://10.10.20.53
+Mavi başlık Cisco Packet Tracer
+Welcome to Cisco Packet Tracer. Opening doors to new opportunities.
+Mind Wide Open.
+Quick Links altında A small page, Copyrights, Image page ve Image bağlantıları göründü.

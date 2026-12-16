@@ -2,14 +2,14 @@
 
 | Stage | Tracking issue | Status | Acceptance summary |
 |---|---|---|---|
-| 1. Connectivity, DHCP and DNS | [#1](https://github.com/caferkilinc/enterprise-network-lab-portfolio/issues/1) | 1A verified; 1B in progress | Two-way ping, distinct DHCP leases, HTTP by IP and DNS name |
+| 1. Connectivity, DHCP and DNS | [#1](https://github.com/caferkilinc/enterprise-network-lab-portfolio/issues/1) | 1A verified. 1B passed on PC-A | Two-way ping, distinct DHCP leases, HTTP by IP and DNS name |
 | 2. VLANs, trunks, STP and routing | [#2](https://github.com/caferkilinc/enterprise-network-lab-portfolio/issues/2) | Planned | Four VLANs, port map, inter-VLAN tests, STP blocked-port evidence |
 | 3. Branch, OSPF and failover | [#3](https://github.com/caferkilinc/enterprise-network-lab-portfolio/issues/3) | Planned | Before/after routes and paths, measured ping loss |
 | 4. ACLs and SSH access | [#4](https://github.com/caferkilinc/enterprise-network-lab-portfolio/issues/4) | Planned | Access matrix with allowed/denied test pairs |
 | 5. Packet analysis and troubleshooting | [#5](https://github.com/caferkilinc/enterprise-network-lab-portfolio/issues/5) | Planned | ARP/DHCP/DNS/TCP observations and five diagnosed faults |
 | 6. Python inventory | [#6](https://github.com/caferkilinc/enterprise-network-lab-portfolio/issues/6) | Planned | Configuration-to-CSV inventory and duplicate-IP detection |
 
-Stages run in order. Stage 1 remains open until DHCP and both HTTP tests pass. The first public release demonstrates stage 1A.
+Stages run in order. Stage 1 remains open for two distinct leases, bidirectional ping evidence and persistence checks. [PC-A results](../evidence/branchready/kabul.md). The first public release demonstrates stage 1A.
 
 ## Address plan
 

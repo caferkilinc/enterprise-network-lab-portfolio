@@ -1,3 +1,7 @@
+# BranchReady · 16 December 2026
+
+[PC-A acceptance](../evidence/branchready/kabul.md) covers one simulated client. Evidence consists of selected command output and browser observations. Both occurrences of the simulated client hardware address in the new DHCP transcript use the same placeholder. The [first attempt](../evidence/branchready/kanit/ilk-deneme.txt) and the later [controlled DNS outage](../evidence/branchready/dns-deneyi.md) are separate events. The 1B binaries remain private.
+
 # Initial public milestone — 3 December 2026
 
 ## Evidence provenance

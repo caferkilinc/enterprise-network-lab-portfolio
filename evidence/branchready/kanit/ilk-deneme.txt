@@ -1,0 +1,11 @@
+16 Aralık 2026 · 01b-branchready.pkt · PC-A
+İlk ad denemesinde sayfa içeriği görünmedi. SRV-01'de A kaydı mevcutken DNS Service yeniden açılan panelde Off görünüyordu.
+C:\>nslookup portal.lab.test
+Server: [10.10.20.53]
+Address:  10.10.20.53
+DNS request timed out.
+    timeout was 15000 milli seconds.
+DNS request timed out.
+    timeout was 15000 milli seconds.
+
+Hizmet On konumuna getirildi. İlk komutun devamında doğru IP döndü. Yeni sorgu ve tarayıcı tekrarı once/T05.txt içinde.

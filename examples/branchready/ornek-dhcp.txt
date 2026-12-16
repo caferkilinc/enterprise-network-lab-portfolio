@@ -1,0 +1,1 @@
+ÖRNEK • Kurgu. PC-A için DHCP 10.10.10.105/24, geçit 10.10.10.1, DNS 10.10.20.53.

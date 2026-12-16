@@ -1,0 +1,5 @@
+16 Aralık 2026 · 01b-dns-deneyi.pkt
+SRV-01 > Services > DNS > DNS Service Off seçildi.
+A kaydı ekranda değişmedi.
+portal.lab.test    A Record    10.10.20.53
+Bu gözlem tek başına istemci erişim testi sayılmaz.
