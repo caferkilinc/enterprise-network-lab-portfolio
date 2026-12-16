@@ -1,0 +1,8 @@
+16 Aralık 2026 · 01b-dns-deneyi.pkt
+Deney, kabul testlerinin geçtiği 01b-branchready.pkt dosyasının ilk kayıt kopyasından açıldı.
+Deney kopyasının başlangıç SHA-256 değeri
+69e5de78fc91c2c7351675178a4871c316c8f0c51869433ce5cf6d701d647652
+
+SRV-01 > Services > HTTP > HTTP On
+SRV-01 > Services > DNS > DNS Service On
+portal.lab.test    A Record    10.10.20.53

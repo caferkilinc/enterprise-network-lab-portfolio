@@ -1,0 +1,16 @@
+16 Aralık 2026 · 01b-dns-deneyi.pkt · PC-A
+SRV-01 > Services > HTTP On, DNS Off. A kaydı değişmedi.
+Web Browser yeniden açıldı. http://portal.lab.test adresinde sayfa boş kaldı.
+Tarayıcıda hata metni görünmedi. Komut isteminde aşağıdaki hata görüldü.
+
+C:\>nslookup portal.lab.test
+
+Server: [10.10.20.53]
+Address:  10.10.20.53
+DNS request timed out.
+    timeout was 15000 milli seconds.
+DNS request timed out.
+    timeout was 15000 milli seconds.
+DNS request timed out.
+    timeout was 15000 milli seconds.
+*** Request to 10.10.20.53 timed-out
